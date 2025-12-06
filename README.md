@@ -1,2 +1,2 @@
-# ALS-POBLACION
-Sample Website
+# ALSWebsite
+A Website for ALS
